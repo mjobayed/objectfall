@@ -1,20 +1,31 @@
 const canvas = document.getElementById("canvas");
 const bottomBar = document.getElementById("bottom-bar");
 
-let block = document.createElement("div");
-block.classList.add("block");
-canvas.appendChild(block);
+let score = 0;
 
-let blockY = 0;
-let canvasHeight = canvas.offsetHeight;
-let blockHeight = block.offsetHeight;
+const createBlock = (x) => {
+  let block = document.createElement("div");
+  block.classList.add("block");
+  block.style.left = `${x}px`;
+  canvas.appendChild(block);
+};
 
-let timerId = setInterval(() => {
-  if (blockY + blockHeight >= canvasHeight) {
-    clearInterval(timerId);
-    block.remove();
-  } else {
-    blockY += 3;
-    block.style.top = `${blockY}px`;
-  }
-}, 25);
+for (let i = 0; i <= 5; i++) {
+  createBlock(100 + i * 100);
+}
+
+// let blockY = 0;
+// let canvasHeight = canvas.offsetHeight;
+// let blockHeight = block.offsetHeight;
+
+// let timerId = setInterval(() => {
+//   if (blockY + blockHeight >= canvasHeight) {
+//     clearInterval(timerId);
+//     score++;
+//     block.remove();
+//     console.log(score);
+//   } else {
+//     blockY += 3;
+//     block.style.top = `${blockY}px`;
+//   }
+// }, 25);
