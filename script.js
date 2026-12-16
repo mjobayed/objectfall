@@ -1,4 +1,6 @@
 const canvas = document.getElementById("canvas");
+const bottomBar = document.getElementById("bottom-bar");
+
 let block = document.createElement("div");
 block.classList.add("block");
 canvas.appendChild(block);
