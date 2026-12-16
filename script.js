@@ -1,5 +1,7 @@
 const canvas = document.getElementById("canvas");
-const block = document.getElementById("block");
+let block = document.createElement("div");
+block.classList.add("block");
+canvas.appendChild(block);
 
 let blockY = 0;
 let canvasHeight = canvas.offsetHeight;
