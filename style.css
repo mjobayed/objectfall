@@ -12,3 +12,17 @@ body {
   width: 100vw;
   color: white;
 }
+
+.canvas {
+  position: relative;
+  background: #181b43;
+  height: 100vh;
+}
+
+.block {
+  position: absolute;
+  background: white;
+  height: 50px;
+  width: 50px;
+  left: 100px;
+}
