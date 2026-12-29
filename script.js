@@ -17,7 +17,8 @@ for (let i = 0; i <= 5; i++) {
   let blockY = -randSpawnY;
   let canvasHeight = canvas.offsetHeight;
   let blockHeight = block.offsetHeight;
-  let randSpeed = Math.floor(Math.random() * 30) + 20;
+  let randSpeed = Math.floor(Math.random() * 10) + 15;
+  let randBlockY = Math.floor(Math.random() * 4) + 2;
 
   let timerId = setInterval(() => {
     if (blockY + blockHeight >= canvasHeight - 10) {
@@ -25,7 +26,7 @@ for (let i = 0; i <= 5; i++) {
       score++;
       block.remove();
     } else {
-      blockY += 3;
+      blockY += randBlockY;
       block.style.top = `${blockY}px`;
     }
   }, randSpeed);
