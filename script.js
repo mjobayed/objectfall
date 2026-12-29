@@ -19,7 +19,7 @@ for (let i = 0; i <= 5; i++) {
   let blockHeight = block.offsetHeight;
 
   let timerId = setInterval(() => {
-    if (blockY + blockHeight >= canvasHeight) {
+    if (blockY + blockHeight >= canvasHeight - 10) {
       clearInterval(timerId);
       score++;
       block.remove();
