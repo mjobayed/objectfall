@@ -13,8 +13,8 @@ const createBlock = (x) => {
 
 for (let i = 0; i <= 5; i++) {
   let block = createBlock(100 + i * 100);
-  console.log(block);
-  let blockY = 0;
+  let randSpawnY = Math.floor(Math.random() * 200) + 50;
+  let blockY = -randSpawnY;
   let canvasHeight = canvas.offsetHeight;
   let blockHeight = block.offsetHeight;
   let randSpeed = Math.floor(Math.random() * 30) + 20;
@@ -24,7 +24,6 @@ for (let i = 0; i <= 5; i++) {
       clearInterval(timerId);
       score++;
       block.remove();
-      console.log(score);
     } else {
       blockY += 3;
       block.style.top = `${blockY}px`;
